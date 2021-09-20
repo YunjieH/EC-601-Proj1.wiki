@@ -16,8 +16,7 @@ Area of focus that interests you in the topic
 
 	I will focus on training a high-accuracy model to classify the patient’s MGMT value from their MRI image.
   
-Literature review
-	
+Literature review	
 	In the paper “MRI to MGMT: predicting methylation status in glioblastoma patients using convolutional recurrent neural networks” author Lichy Han and Maulik R Kamdar mentioned ‘MRI image frames are grayscale, and instead of RGB channel values, each pixel is assigned a numerical value termed the Hounsfield Unit (HU), which is a measure of radiodensity’. So, they chose 20 hu as the threshold to reduce the noise of the image and limit the size of the image to 128 x 128. They made an bi-directional convolutional recurrent neural network (CRNN) architecture. The image will first go through CNN. The convolution layer will extract the important features. Then go through two layers of NN. Then the image will be converted to a vector. Then use RNN to analysis these vector and label. All these processes are based on the TensorFlow Python library. They split the MRI scans into a 70% training set, 15% validation set, and 15% test set. Their test set accuracy is around 62%.
 	In another paper “MRI-Based Deep-Learning Method for Determining Glioma MGMT Promoter Methylation Status” author Yogananda and his team main focused on the T2-W1 image data. and another difference than Lichy Han and Maulik R Kamdar is Yogananda and his team use 3D-dense-UNets as a training model.  Their test set accuracy is almost 85%.
 
